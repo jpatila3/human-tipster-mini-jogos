@@ -70,17 +70,14 @@ function mostrarEfeito(acertou) {
       const angulo = (i / 14) * Math.PI * 2;
       const p = document.createElement("span");
       p.className = "particula";
-      p.style.setProperty("--dx", `${Math.cos(angulo) * 130}px`);
-      p.style.setProperty("--dy", `${Math.sin(angulo) * 130}px`);
+      p.style.setProperty("--dx", `${Math.cos(angulo) * 90}px`);
+      p.style.setProperty("--dy", `${Math.sin(angulo) * 90}px`);
       p.style.background = cores[i % cores.length];
       elEfeito.appendChild(p);
     }
   } else {
     elEfeito.className = "efeito cartao";
-    const caixa = document.createElement("span");
-    caixa.className = "cartao-caixa";
-    caixa.textContent = "🟥 Cartão vermelho";
-    elEfeito.appendChild(caixa);
+    elEfeito.textContent = "🟥 Cartão vermelho";
   }
 }
 
