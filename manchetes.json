@@ -34,5 +34,71 @@
     "verdadeira": false,
     "explicacao": "A Premier League começou em 1992-93, quando a Liga de Futebol Inglesa se separou da Football League.",
     "fonte": "Premier League"
+  },
+  {
+    "texto": "Eusébio marcou nove golos no Mundial de 1966",
+    "verdadeira": true,
+    "explicacao": "Foi o melhor marcador desse Mundial, com nove golos, e Portugal terminou em 3.º lugar.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "Pelé ganhou quatro Mundiais pela Seleção brasileira",
+    "verdadeira": false,
+    "explicacao": "Pelé ganhou três Mundiais, em 1958, 1962 e 1970.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "O Ajax ganhou a Liga dos Campeões quatro vezes seguidas",
+    "verdadeira": false,
+    "explicacao": "O Ajax ganhou três vezes seguidas, em 1971, 1972 e 1973.",
+    "fonte": "UEFA"
+  },
+  {
+    "texto": "O Real Madrid venceu o Benfica na final da Taça dos Campeões de 1962",
+    "verdadeira": false,
+    "explicacao": "Foi o Benfica que venceu, por 5-3, na final disputada em Amesterdão.",
+    "fonte": "UEFA"
+  },
+  {
+    "texto": "A Arábia Saudita venceu a Argentina no Mundial do Qatar",
+    "verdadeira": true,
+    "explicacao": "A Arábia Saudita ganhou por 2-1 na primeira jornada do grupo C, em novembro de 2022.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "A Inglaterra ganhou o Mundial de 1966 em casa",
+    "verdadeira": true,
+    "explicacao": "Venceu a Alemanha Ocidental por 4-2 após prolongamento, no Wembley.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "O Brasil venceu o Mundial de 1982",
+    "verdadeira": false,
+    "explicacao": "Quem venceu foi a Itália, por 3-1 à Alemanha Ocidental, na final de Madrid.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "Portugal ganhou a Liga das Nações em 2019",
+    "verdadeira": true,
+    "explicacao": "Venceu a Holanda por 1-0 na final, disputada no Estádio do Dragão, no Porto.",
+    "fonte": "UEFA"
+  },
+  {
+    "texto": "O Leicester foi campeão inglês em 2015/16",
+    "verdadeira": true,
+    "explicacao": "Foi uma das maiores surpresas da história da Premier League, com Claudio Ranieri como treinador.",
+    "fonte": "Premier League"
+  },
+  {
+    "texto": "Zidane foi expulso na final do Mundial de 2006",
+    "verdadeira": true,
+    "explicacao": "Foi expulso no prolongamento, depois de uma cabeçada a Materazzi, e a Itália venceu nos penáltis.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "O Liverpool recuperou de 3-0 ao intervalo na final da Liga dos Campeões de 2005",
+    "verdadeira": true,
+    "explicacao": "Empatou com o Milan e ganhou nos penáltis, em Istambul.",
+    "fonte": "UEFA"
   }
 ]

@@ -12,6 +12,8 @@ const elErro = el("erro");
 const btnVerdade = el("btn-verdade");
 const btnMentira = el("btn-mentira");
 const btnSeguinte = el("btn-seguinte");
+const elRonda = el("ronda");
+const elEfeito = el("efeito");
 
 let manchetes = [];
 let baralho = [];
@@ -46,6 +48,40 @@ function setBotoes(ativos) {
   btnMentira.disabled = !ativos;
 }
 
+// Limpa o efeito da ronda anterior (golo ou cartão vermelho).
+function limparEfeitos() {
+  elEfeito.className = "efeito";
+  elEfeito.textContent = "";
+  elRonda.classList.remove("vitoria", "derrota");
+  void elEfeito.offsetWidth; // força o reinício das animações
+}
+
+// Golo com partículas para um acerto; cartão vermelho a abanar para um erro.
+function mostrarEfeito(acertou) {
+  limparEfeitos();
+  elRonda.classList.add(acertou ? "vitoria" : "derrota");
+  if (acertou) {
+    elEfeito.className = "efeito golo";
+    elEfeito.textContent = "⚽ Golo!";
+    const cores = ["#facc15", "#22c55e", "#ffffff"];
+    for (let i = 0; i < 14; i++) {
+      const angulo = (i / 14) * Math.PI * 2;
+      const p = document.createElement("span");
+      p.className = "particula";
+      p.style.setProperty("--dx", `${Math.cos(angulo) * 130}px`);
+      p.style.setProperty("--dy", `${Math.sin(angulo) * 130}px`);
+      p.style.background = cores[i % cores.length];
+      elEfeito.appendChild(p);
+    }
+  } else {
+    elEfeito.className = "efeito cartao";
+    const caixa = document.createElement("span");
+    caixa.className = "cartao-caixa";
+    caixa.textContent = "🟥 Cartão vermelho";
+    elEfeito.appendChild(caixa);
+  }
+}
+
 function atualizarPlacar() {
   el("pontos").textContent = acertos;
   el("total").textContent = respondidas;
@@ -74,6 +110,7 @@ function mostrarRonda() {
   elFonte.textContent = "";
   btnSeguinte.hidden = true;
   btnSeguinte.textContent = "Seguinte";
+  limparEfeitos();
   setBotoes(false);
   rodarAgulha(0);
   analisar();
@@ -89,6 +126,7 @@ function responder(respostaVerdade) {
   if (acertou) acertos++;
   respondidas++;
   atualizarPlacar();
+  mostrarEfeito(acertou);
 
   // A agulha vai para o lado da verdade da manchete.
   rodarAgulha(r.verdadeira ? 60 : -60);
