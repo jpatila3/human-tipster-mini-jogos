@@ -9,15 +9,32 @@
   <body>
     <main>
       <h1>Verdade ou Mentira</h1>
-      <p class="subtitulo">Protótipo do polígrafo: ainda sem manchetes.</p>
+      <p class="subtitulo">Lê a manchete e apanha o polígrafo.</p>
 
-      <section class="ronda" id="ronda">
-        <p id="manchete">A carregar…</p>
-        <div class="botoes">
-          <button id="btn-verdade" type="button">Verdade</button>
-          <button id="btn-mentira" type="button">Mentira</button>
-        </div>
+      <section class="poligrafo" aria-live="polite">
+        <svg viewBox="0 0 200 120" class="medidor" aria-hidden="true">
+          <path d="M20 100 A80 80 0 0 1 180 100" class="arco" />
+          <text x="22" y="118" class="rotulo">Mentira</text>
+          <text x="178" y="118" class="rotulo" text-anchor="end">Verdade</text>
+          <line id="agulha" x1="100" y1="100" x2="100" y2="34" class="agulha" />
+          <circle cx="100" cy="100" r="6" class="eixo" />
+        </svg>
+        <p id="estado" class="estado"></p>
       </section>
+
+      <section class="ronda">
+        <p id="manchete" class="manchete">A carregar manchetes…</p>
+        <div class="botoes">
+          <button id="btn-verdade" type="button" disabled>Verdade</button>
+          <button id="btn-mentira" type="button" disabled>Mentira</button>
+        </div>
+        <p id="resultado" class="resultado" aria-live="polite"></p>
+        <p id="fonte" class="fonte"></p>
+        <button id="btn-seguinte" type="button" class="secundario" hidden>Seguinte</button>
+      </section>
+
+      <p class="pontuacao">Acertos: <span id="pontos">0</span> de <span id="total">0</span></p>
+      <p id="erro" class="erro" hidden></p>
     </main>
     <script src="game.js"></script>
   </body>

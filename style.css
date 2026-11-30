@@ -1,6 +1,8 @@
 :root {
   --fundo: #0f172a;
   --texto: #e2e8f0;
+  --secundario: #94a3b8;
+  --cartao: #1e293b;
   --destaque: #22c55e;
   --perigo: #ef4444;
 }
@@ -9,7 +11,20 @@
   :root:not([data-theme="dark"]) {
     --fundo: #f8fafc;
     --texto: #0f172a;
+    --secundario: #475569;
+    --cartao: #ffffff;
   }
+}
+
+:root[data-theme="dark"] {
+  --fundo: #0f172a;
+  --texto: #e2e8f0;
+  --secundario: #94a3b8;
+  --cartao: #1e293b;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 body {
@@ -31,15 +46,63 @@ main {
   text-align: center;
 }
 
-.subtitulo {
-  opacity: 0.7;
+.subtitulo,
+.pontuacao {
+  color: var(--secundario);
+}
+
+.poligrafo {
+  margin-top: 16px;
+}
+
+.medidor {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+
+.arco {
+  fill: none;
+  stroke: var(--secundario);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.rotulo {
+  fill: var(--secundario);
+  font-size: 11px;
+  font-family: inherit;
+}
+
+.agulha {
+  stroke: var(--texto);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transform-origin: 100px 100px;
+  transition: transform 0.6s ease;
+}
+
+.eixo {
+  fill: var(--texto);
+}
+
+.estado {
+  min-height: 1.5em;
+  font-weight: 600;
 }
 
 .ronda {
-  margin-top: 32px;
+  margin-top: 16px;
   padding: 24px;
-  border: 1px solid currentColor;
   border-radius: 12px;
+  background: var(--cartao);
+}
+
+.manchete {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+  min-height: 3em;
 }
 
 .botoes {
@@ -59,10 +122,37 @@ button {
   min-width: 120px;
 }
 
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
 #btn-verdade {
   background: var(--destaque);
 }
 
 #btn-mentira {
   background: var(--perigo);
+}
+
+.secundario {
+  margin-top: 16px;
+  background: transparent;
+  color: var(--texto);
+  border: 1px solid var(--secundario);
+}
+
+.resultado {
+  font-weight: 600;
+  margin: 16px 0 4px;
+}
+
+.fonte {
+  color: var(--secundario);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.erro {
+  color: var(--perigo);
 }

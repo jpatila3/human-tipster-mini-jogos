@@ -1,0 +1,38 @@
+[
+  {
+    "texto": "Portugal conquistou o Euro 2016 em França",
+    "verdadeira": true,
+    "explicacao": "Portugal venceu a França na final por 1-0 após prolongamento, com golo de Éder.",
+    "fonte": "UEFA"
+  },
+  {
+    "texto": "Messi foi campeão do mundo com a Argentina em 2022, no Qatar",
+    "verdadeira": true,
+    "explicacao": "A Argentina venceu a França nos penáltis (3-3 no final do prolongamento), na final de 18 de dezembro de 2022.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "O Benfica venceu a Taça dos Campeões Europeus em 1962",
+    "verdadeira": true,
+    "explicacao": "O Benfica bateu o Real Madrid por 5-3 na final de Amesterdão, em 1962.",
+    "fonte": "UEFA"
+  },
+  {
+    "texto": "Portugal foi campeão do mundo em 2010, na África do Sul",
+    "verdadeira": false,
+    "explicacao": "Quem venceu o Mundial de 2010 foi a Espanha, por 1-0 contra os Países Baixos, com golo de Iniesta no prolongamento.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "Cristiano Ronaldo nasceu em Lisboa",
+    "verdadeira": false,
+    "explicacao": "Ronaldo nasceu no Funchal, na Madeira, a 5 de fevereiro de 1985.",
+    "fonte": "Registo de nascimento"
+  },
+  {
+    "texto": "A Premier League começou em 1980",
+    "verdadeira": false,
+    "explicacao": "A Premier League começou em 1992-93, quando a Liga de Futebol Inglesa se separou da Football League.",
+    "fonte": "Premier League"
+  }
+]
