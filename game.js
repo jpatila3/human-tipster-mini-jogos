@@ -14,6 +14,8 @@ const btnMentira = el("btn-mentira");
 const btnSeguinte = el("btn-seguinte");
 const elRonda = el("ronda");
 const elEfeito = el("efeito");
+const elLeitura = el("leitura");
+const TAMANHO_JOGO = 10; // melhor de 10
 
 let manchetes = [];
 let baralho = [];
@@ -91,7 +93,8 @@ function analisar() {
   podeResponder = false;
   elEstado.textContent = "A analisar…";
   const oscilar = setInterval(() => {
-    rodarAgulha(Math.round(Math.random() * 120 - 60));
+    rodarAgulha(Math.round(Math.random() * 140 - 70));
+    elLeitura.textContent = `Sinceridade: ${Math.floor(Math.random() * 100)}%`;
   }, 150);
   const fim = setTimeout(() => {
     clearInterval(oscilar);
@@ -112,6 +115,7 @@ function mostrarRonda() {
   btnSeguinte.textContent = "Seguinte";
   limparEfeitos();
   setBotoes(false);
+  elLeitura.textContent = "Sinceridade: --";
   rodarAgulha(0);
   analisar();
 }
@@ -129,7 +133,12 @@ function responder(respostaVerdade) {
   mostrarEfeito(acertou);
 
   // A agulha vai para o lado da verdade da manchete.
-  rodarAgulha(r.verdadeira ? 60 : -60);
+  rodarAgulha(r.verdadeira ? 70 : -70);
+  // Leitura final: resposta certa dá sinceridade alta, errada dá baixa.
+  const leitura = acertou
+    ? 70 + Math.floor(Math.random() * 30)
+    : 5 + Math.floor(Math.random() * 35);
+  elLeitura.textContent = `Sinceridade: ${leitura}%`;
   elEstado.textContent = acertou
     ? "Acertaste! O polígrafo confirma."
     : "Errado! O polígrafo não mente.";
@@ -166,7 +175,7 @@ function fimDeJogo() {
 function reiniciar() {
   limparTemporizadores();
   terminou = false;
-  baralho = baralhar(manchetes);
+  baralho = baralhar(manchetes).slice(0, TAMANHO_JOGO);
   indice = 0;
   acertos = 0;
   respondidas = 0;
@@ -185,6 +194,35 @@ btnSeguinte.addEventListener("click", () => {
     seguinte();
   }
 });
+
+// Marcações tipo velocímetro: de -90° (mentira) a 90° (verdade), graduadas de 15 em 15 graus.
+function criarEscala() {
+  const grupo = el("escala");
+  const ns = "http://www.w3.org/2000/svg";
+  for (let g = -90; g <= 90; g += 15) {
+    const rad = (g * Math.PI) / 180;
+    const maior = g % 45 === 0;
+    const rInterno = maior ? 62 : 72;
+    const linha = document.createElementNS(ns, "line");
+    linha.setAttribute("x1", (100 + 80 * Math.sin(rad)).toFixed(2));
+    linha.setAttribute("y1", (100 - 80 * Math.cos(rad)).toFixed(2));
+    linha.setAttribute("x2", (100 + rInterno * Math.sin(rad)).toFixed(2));
+    linha.setAttribute("y2", (100 - rInterno * Math.cos(rad)).toFixed(2));
+    linha.setAttribute("class", maior ? "tick maior" : "tick");
+    grupo.appendChild(linha);
+
+    const numeros = { "-45": "25", "0": "50", "45": "75" };
+    if (numeros[g] !== undefined) {
+      const texto = document.createElementNS(ns, "text");
+      texto.setAttribute("x", (100 + 54 * Math.sin(rad)).toFixed(2));
+      texto.setAttribute("y", (100 - 54 * Math.cos(rad) + 3).toFixed(2));
+      texto.setAttribute("text-anchor", "middle");
+      texto.setAttribute("class", "numero");
+      texto.textContent = numeros[g];
+      grupo.appendChild(texto);
+    }
+  }
+}
 
 async function carregarManchetes() {
   try {
@@ -207,4 +245,5 @@ async function carregarManchetes() {
   }
 }
 
+criarEscala();
 carregarManchetes();

@@ -10,16 +10,23 @@
     <div id="efeito" class="efeito" aria-hidden="true"></div>
     <main>
       <h1>Verdade ou Mentira</h1>
-      <p class="subtitulo">Lê a manchete e apanha o polígrafo.</p>
+      <p class="subtitulo">Melhor de 10: lê a manchete e apanha o polígrafo.</p>
 
       <section class="poligrafo" aria-live="polite">
         <svg viewBox="0 0 200 120" class="medidor" aria-hidden="true">
-          <path d="M20 100 A80 80 0 0 1 180 100" class="arco" />
+          <!-- Zonas: vermelho = mentira, cinzento = dúvida, verde = verdade -->
+          <path d="M20 100 A80 80 0 0 1 60 30.7" class="zona zona-mentira" />
+          <path d="M60 30.7 A80 80 0 0 1 140 30.7" class="zona zona-duvida" />
+          <path d="M140 30.7 A80 80 0 0 1 180 100" class="zona zona-verdade" />
+          <!-- Marcações do velocímetro, geradas em game.js -->
+          <g id="escala"></g>
           <text x="22" y="118" class="rotulo">Mentira</text>
           <text x="178" y="118" class="rotulo" text-anchor="end">Verdade</text>
-          <line id="agulha" x1="100" y1="100" x2="100" y2="34" class="agulha" />
-          <circle cx="100" cy="100" r="6" class="eixo" />
+          <!-- Seta: haste, ponta e cauda -->
+          <polygon id="agulha" class="agulha" points="97,100 103,100 103,54 112,54 100,28 88,54 97,54" />
+          <circle cx="100" cy="100" r="7" class="eixo" />
         </svg>
+        <p id="leitura" class="leitura">Sinceridade: --</p>
         <p id="estado" class="estado"></p>
       </section>
 
