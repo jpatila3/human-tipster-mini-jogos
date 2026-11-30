@@ -94,7 +94,6 @@ function analisar() {
   elEstado.textContent = "A analisar…";
   const oscilar = setInterval(() => {
     rodarAgulha(Math.round(Math.random() * 140 - 70));
-    elLeitura.textContent = `Sinceridade: ${Math.floor(Math.random() * 100)}%`;
   }, 150);
   const fim = setTimeout(() => {
     clearInterval(oscilar);
@@ -115,7 +114,7 @@ function mostrarRonda() {
   btnSeguinte.textContent = "Seguinte";
   limparEfeitos();
   setBotoes(false);
-  elLeitura.textContent = "Sinceridade: --";
+  elLeitura.textContent = "Leitura: a analisar…";
   rodarAgulha(0);
   analisar();
 }
@@ -134,11 +133,8 @@ function responder(respostaVerdade) {
 
   // A agulha vai para o lado da verdade da manchete.
   rodarAgulha(r.verdadeira ? 70 : -70);
-  // Leitura final: resposta certa dá sinceridade alta, errada dá baixa.
-  const leitura = acertou
-    ? 70 + Math.floor(Math.random() * 30)
-    : 5 + Math.floor(Math.random() * 35);
-  elLeitura.textContent = `Sinceridade: ${leitura}%`;
+  // A leitura mostra o veredicto que a agulha aponta: a verdade da manchete.
+  elLeitura.textContent = r.verdadeira ? "Leitura: Verdade" : "Leitura: Mentira";
   elEstado.textContent = acertou
     ? "Acertaste! O polígrafo confirma."
     : "Errado! O polígrafo não mente.";
