@@ -100,5 +100,59 @@
     "verdadeira": true,
     "explicacao": "Empatou com o Milan e ganhou nos penáltis, em Istambul.",
     "fonte": "UEFA"
+  },
+  {
+    "texto": "A Espanha venceu o Mundial de 2026, na final contra a Argentina",
+    "verdadeira": true,
+    "explicacao": "Ganhou por 1-0 após prolongamento, no MetLife Stadium, em Nova Jérsia, a 19 de julho de 2026.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "A Argentina venceu o Mundial de 2026",
+    "verdadeira": false,
+    "explicacao": "Quem venceu foi a Espanha, por 1-0 após prolongamento. A Argentina foi vice-campeã.",
+    "fonte": "FIFA"
+  },
+  {
+    "texto": "Portugal foi eliminado pela Espanha nos oitavos de final do Mundial de 2026",
+    "verdadeira": true,
+    "explicacao": "Perdeu por 1-0 em Dallas, a 6 de julho de 2026, com o golo decisivo já no tempo de descontos.",
+    "fonte": "Record"
+  },
+  {
+    "texto": "Portugal chegou aos quartos de final do Mundial de 2026",
+    "verdadeira": false,
+    "explicacao": "Portugal ficou nos oitavos de final, eliminado pela Espanha.",
+    "fonte": "Record"
+  },
+  {
+    "texto": "Harry Kane venceu a Bola de Ouro de 2026",
+    "verdadeira": true,
+    "explicacao": "A cerimónia foi em Londres, a 26 de outubro de 2026. Alexia Putellas venceu a categoria feminina.",
+    "fonte": "Folha de Pernambuco"
+  },
+  {
+    "texto": "Ousmane Dembélé venceu a Bola de Ouro de 2026",
+    "verdadeira": false,
+    "explicacao": "A Bola de Ouro de 2026 foi para Harry Kane.",
+    "fonte": "Folha de Pernambuco"
+  },
+  {
+    "texto": "O PSG foi bicampeão europeu ao vencer o Arsenal nos penáltis na final de 2026",
+    "verdadeira": true,
+    "explicacao": "Empatou 1-1 em Budapeste e ganhou por 4-3 nos penáltis.",
+    "fonte": "Euronews"
+  },
+  {
+    "texto": "O Arsenal venceu a Liga dos Campeões de 2026",
+    "verdadeira": false,
+    "explicacao": "O Arsenal perdeu a final com o PSG nos penáltis (4-3), após empate 1-1 em Budapeste.",
+    "fonte": "Euronews"
+  },
+  {
+    "texto": "Roberto Martínez deixou o comando da seleção portuguesa depois do Mundial de 2026",
+    "verdadeira": true,
+    "explicacao": "Confirmou que saía do cargo depois da eliminação diante da Espanha.",
+    "fonte": "Flashscore"
   }
 ]
