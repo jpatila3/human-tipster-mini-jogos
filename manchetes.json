@@ -154,5 +154,125 @@
     "verdadeira": true,
     "explicacao": "Confirmou que saía do cargo depois da eliminação diante da Espanha.",
     "fonte": "Flashscore"
+  },
+  {
+    "texto": "O FC Porto foi campeão nacional na Liga Portugal 2025/26, com Francesco Farioli como treinador",
+    "verdadeira": true,
+    "explicacao": "Foi o 31.º título nacional do clube, na primeira época do treinador italiano.",
+    "fonte": "RTP"
+  },
+  {
+    "texto": "O Arsenal foi campeão da Premier League 2025/26",
+    "verdadeira": true,
+    "explicacao": "Foi o primeiro título do clube na Premier League em 22 anos, garantido sem precisar de jogar a última jornada.",
+    "fonte": "Premier League"
+  },
+  {
+    "texto": "O Chelsea venceu o Mundial de Clubes de 2025, na final contra o PSG",
+    "verdadeira": true,
+    "explicacao": "Ganhou por 3-0, a 13 de julho de 2025, em Nova Jérsia, com dois golos de Cole Palmer.",
+    "fonte": "ESPN"
+  },
+  {
+    "texto": "O PSG venceu o Mundial de Clubes de 2025",
+    "verdadeira": false,
+    "explicacao": "Foi o Chelsea que venceu a final por 3-0, a 13 de julho de 2025.",
+    "fonte": "ESPN"
+  },
+  {
+    "texto": "Mbappé foi o melhor marcador do Mundial de 2026 e levou a Chuteira de Ouro",
+    "verdadeira": true,
+    "explicacao": "Marcou 10 golos no torneio, à frente de Messi, que fez 8.",
+    "fonte": "Times Brasil"
+  },
+  {
+    "texto": "Messi foi o melhor marcador do Mundial de 2026",
+    "verdadeira": false,
+    "explicacao": "Foi Mbappé, com 10 golos. Messi fechou o torneio com 8.",
+    "fonte": "Times Brasil"
+  },
+  {
+    "texto": "Jorge Jesus foi escolhido como novo selecionador de Portugal, com contrato até 2030",
+    "verdadeira": true,
+    "explicacao": "Substituiu Roberto Martínez depois da eliminação no Mundial de 2026.",
+    "fonte": "RFM"
+  },
+  {
+    "texto": "O Aston Villa venceu a Liga Europa 2025/26, na final contra o Friburgo",
+    "verdadeira": true,
+    "explicacao": "Ganhou por 3-0, em Istambul, a 20 de maio de 2026, com golos de Tielemans, Buendía e Morgan Rogers.",
+    "fonte": "RTP"
+  },
+  {
+    "texto": "O Friburgo venceu a Liga Europa 2025/26",
+    "verdadeira": false,
+    "explicacao": "Quem venceu foi o Aston Villa, por 3-0, na final de Istambul.",
+    "fonte": "RTP"
+  },
+  {
+    "texto": "O Bayern de Munique foi campeão da Bundesliga 2025/26, o seu 35.º título nacional",
+    "verdadeira": true,
+    "explicacao": "O título ficou decidido a 19 de abril de 2026, com vitória por 4-2 sobre o Stuttgart.",
+    "fonte": "FC Bayern"
+  },
+  {
+    "texto": "O Borussia Dortmund foi campeão da Bundesliga 2025/26",
+    "verdadeira": false,
+    "explicacao": "Foi o Bayern de Munique, que conquistou o seu 35.º título nacional.",
+    "fonte": "FC Bayern"
+  },
+  {
+    "texto": "O Inter de Milão foi campeão italiano 2025/26, o seu 21.º scudetto",
+    "verdadeira": true,
+    "explicacao": "O título foi garantido com vitória por 2-0 sobre o Parma, com três jornadas ainda por disputar.",
+    "fonte": "Sky TG24"
+  },
+  {
+    "texto": "O PSG foi campeão francês 2025/26 pela quinta vez seguida",
+    "verdadeira": true,
+    "explicacao": "Conquistou o título a 13 de maio de 2026, com vitória sobre o Lens por 2-0.",
+    "fonte": "ligue1.com"
+  },
+  {
+    "texto": "O Lens foi campeão francês em 2025/26",
+    "verdadeira": false,
+    "explicacao": "Foi o PSG, que conquistou o título pela quinta vez seguida.",
+    "fonte": "ligue1.com"
+  },
+  {
+    "texto": "O Flamengo venceu a Libertadores de 2025 ao bater o Palmeiras na final, em Lima",
+    "verdadeira": true,
+    "explicacao": "Ganhou por 1-0, a 29 de novembro de 2025, com golo de Danilo.",
+    "fonte": "Infomoney"
+  },
+  {
+    "texto": "O Palmeiras venceu a Libertadores de 2025",
+    "verdadeira": false,
+    "explicacao": "Foi o Flamengo que ganhou a final por 1-0, em Lima.",
+    "fonte": "Infomoney"
+  },
+  {
+    "texto": "O Flamengo foi campeão brasileiro em 2025",
+    "verdadeira": true,
+    "explicacao": "Garantiu o título a 3 de dezembro, com vitória por 1-0 sobre o Ceará, com uma jornada ainda por disputar.",
+    "fonte": "CBF"
+  },
+  {
+    "texto": "O Euro 2028 será disputado no Reino Unido e na Irlanda",
+    "verdadeira": true,
+    "explicacao": "A UEFA escolheu estas associações em outubro de 2023. A Itália e a Turquia organizam o Euro 2032.",
+    "fonte": "UEFA"
+  },
+  {
+    "texto": "A Itália e a Turquia organizam o Euro 2028",
+    "verdadeira": false,
+    "explicacao": "Essa dupla organiza o Euro 2032. O Euro 2028 será no Reino Unido e na Irlanda.",
+    "fonte": "UEFA"
+  },
+  {
+    "texto": "O Benfica venceu a Supertaça de 2026",
+    "verdadeira": false,
+    "explicacao": "Foi o FC Porto que venceu o Torreense, por 1-0, em Coimbra, a 1 de agosto de 2026.",
+    "fonte": "CM Jornal"
   }
 ]
