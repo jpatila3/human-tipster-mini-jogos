@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Árbitro de VAR · Human Tipster</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Árbitro de VAR</h1>
+      <p class="subtitulo">Melhor de 5 · Vê a repetição e decide. Grátis, sem conta.</p>
+
+      <section class="cena" aria-live="polite">
+        <div class="cabeca">
+          <span id="titulo-cena" class="titulo-cena">A carregar…</span>
+          <button id="btn-repetir" type="button" class="pequeno" hidden>Ver repetição</button>
+        </div>
+
+        <svg id="campo" class="campo" viewBox="48 -2 54 74" role="img" aria-label="Repetição da jogada"></svg>
+      </section>
+
+      <section class="decisao">
+        <p id="pergunta" class="pergunta"></p>
+        <div id="opcoes" class="opcoes"></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <p id="explicacao" class="explicacao"></p>
+        <button id="btn-seguinte" type="button" class="secundario" hidden>Seguinte</button>
+      </section>
+
+      <p class="pontuacao">Acertos: <span id="pontos">0</span> de <span id="total">0</span></p>
+      <p id="erro" class="erro" hidden></p>
+      <p class="aviso">Só para brincar. Regras simplificadas, baseadas nas Leis do Jogo. Não se joga a dinheiro.</p>
+    </main>
+    <script src="cenarios.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>

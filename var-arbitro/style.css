@@ -1,0 +1,235 @@
+:root {
+  --branco: #f8fafc;
+  --secundario: #cbd5e1;
+  --relva-escura: #14532d;
+  --relva: #166534;
+  --relva-clara: #15803d;
+  --cartao: rgba(2, 6, 23, 0.85);
+  --verde: #22c55e;
+  --vermelho: #dc2626;
+  --amarelo: #facc15;
+  --azul: #3b82f6;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--branco);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background-color: var(--relva-escura);
+  background-image:
+    radial-gradient(circle at 50% 50%, transparent 0 62px, rgba(255, 255, 255, 0.3) 62px 64px, transparent 64px),
+    linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.3)),
+    repeating-linear-gradient(90deg, var(--relva) 0 80px, var(--relva-clara) 80px 160px);
+  background-size: 100% 100%, 2px 100%, 100% 100%;
+  background-position: center, center, center;
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+main {
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.subtitulo,
+.pontuacao,
+.aviso {
+  color: var(--secundario);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+.aviso {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin-top: 24px;
+}
+
+.cena,
+.decisao {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--cartao);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.cabeca {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.titulo-cena {
+  font-weight: 700;
+  text-align: left;
+}
+
+.campo {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  background: #1f7a3a;
+}
+
+/* Linhas do campo */
+.linhas {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 0.35;
+  opacity: 0.9;
+}
+
+.linhas .baliza {
+  fill: #ffffff;
+  stroke: none;
+}
+
+.linha-fora {
+  stroke: var(--amarelo);
+  stroke-width: 0.4;
+  stroke-dasharray: 1.5 1.2;
+  opacity: 0.9;
+}
+
+.trajeto {
+  stroke: var(--amarelo);
+  stroke-width: 0.5;
+  stroke-dasharray: 1.2 1;
+  fill: none;
+}
+
+/* Jogadores e bola: movidos com transform, com transição para a repetição. */
+.ator,
+.bola {
+  transition: transform 1.1s ease-in-out;
+}
+
+.bola circle {
+  fill: #ffffff;
+  stroke: #111827;
+  stroke-width: 0.3;
+}
+
+.pergunta {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+.opcoes {
+  display: grid;
+  gap: 8px;
+}
+
+.opcoes button {
+  font: inherit;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--secundario);
+  background: #0f172a;
+  color: var(--branco);
+  cursor: pointer;
+  text-align: left;
+}
+
+.opcoes button:hover:not(:disabled) {
+  border-color: var(--amarelo);
+}
+
+.opcoes button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.opcoes button.certa {
+  border-color: var(--verde);
+  background: #14532d;
+  opacity: 1;
+}
+
+.opcoes button.errada {
+  border-color: var(--vermelho);
+  background: #7f1d1d;
+  opacity: 1;
+}
+
+.feedback {
+  font-weight: 700;
+  min-height: 1.4em;
+  margin: 12px 0 4px;
+}
+
+.feedback.certa {
+  color: #86efac;
+}
+
+.feedback.errada {
+  color: #fca5a5;
+}
+
+.explicacao {
+  color: var(--secundario);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 0;
+  text-align: left;
+}
+
+button {
+  font: inherit;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  min-width: 120px;
+}
+
+.pequeno {
+  min-width: 0;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  background: var(--azul);
+}
+
+.secundario {
+  margin-top: 12px;
+  background: transparent;
+  color: var(--branco);
+  border: 1px solid var(--secundario);
+}
+
+.erro {
+  color: #fecaca;
+  background: var(--cartao);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ator,
+  .bola {
+    transition: none;
+  }
+}
