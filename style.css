@@ -215,6 +215,65 @@ button:disabled {
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
 }
 
+.registo,
+.classificacao {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--cartao);
+  text-align: left;
+}
+
+.registo p,
+.classificacao h2 {
+  text-align: center;
+}
+
+.registo form {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.registo input {
+  flex: 1;
+  font: inherit;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--secundario);
+  background: #0f172a;
+  color: var(--branco);
+  min-width: 0;
+}
+
+.registo .secundario {
+  margin-top: 0;
+  min-width: 96px;
+}
+
+.classificacao h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.classificacao ol {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.classificacao li {
+  padding: 4px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.classificacao .aviso {
+  text-align: center;
+  margin: 8px 0 0;
+}
+
 /* Distintivo centrado e opaco: não cobre o ecrã nem deixa ver o conteúdo por trás. */
 .efeito {
   position: fixed;

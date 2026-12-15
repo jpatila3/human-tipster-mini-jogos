@@ -15,6 +15,12 @@ const btnSeguinte = el("btn-seguinte");
 const elRonda = el("ronda");
 const elEfeito = el("efeito");
 const elLeitura = el("leitura");
+const elRegisto = el("registo");
+const elFormRegisto = el("form-registo");
+const elNome = el("nome");
+const elLista = el("lista-classificacao");
+const elSemClassificacao = el("sem-classificacao");
+const CHAVE_CLASSIFICACAO = "verdade-ou-mentira:classificacao";
 const TAMANHO_JOGO = 10; // melhor de 10
 
 let manchetes = [];
@@ -163,6 +169,8 @@ function fimDeJogo() {
   btnMentira.hidden = true;
   btnSeguinte.textContent = "Jogar de novo";
   btnSeguinte.hidden = false;
+  elNome.value = "";
+  elRegisto.hidden = false;
 }
 
 function reiniciar() {
@@ -174,6 +182,7 @@ function reiniciar() {
   respondidas = 0;
   btnVerdade.hidden = false;
   btnMentira.hidden = false;
+  elRegisto.hidden = true;
   atualizarPlacar();
   mostrarRonda();
 }
@@ -186,6 +195,50 @@ btnSeguinte.addEventListener("click", () => {
   } else {
     seguinte();
   }
+});
+
+// Classificação guardada no localStorage deste browser (top 10).
+function lerClassificacao() {
+  try {
+    const dados = JSON.parse(localStorage.getItem(CHAVE_CLASSIFICACAO));
+    return Array.isArray(dados) ? dados : [];
+  } catch (erro) {
+    return [];
+  }
+}
+
+function gravarClassificacao(lista) {
+  try {
+    localStorage.setItem(CHAVE_CLASSIFICACAO, JSON.stringify(lista));
+  } catch (erro) {
+    // Sem armazenamento disponível (modo privado, por exemplo): a classificação não fica guardada.
+  }
+}
+
+function desenharClassificacao() {
+  const lista = lerClassificacao();
+  elLista.replaceChildren();
+  lista.forEach((entrada) => {
+    const item = document.createElement("li");
+    const nome = document.createElement("span");
+    nome.textContent = entrada.nome;
+    const pontos = document.createElement("strong");
+    pontos.textContent = `${entrada.acertos}/${entrada.total}`;
+    item.append(nome, pontos);
+    elLista.appendChild(item);
+  });
+  elSemClassificacao.hidden = lista.length > 0;
+}
+
+elFormRegisto.addEventListener("submit", (evento) => {
+  evento.preventDefault();
+  const nome = elNome.value.trim().slice(0, 20) || "Anónimo";
+  const lista = lerClassificacao();
+  lista.push({ nome, acertos, total: baralho.length, data: new Date().toISOString().slice(0, 10) });
+  lista.sort((a, b) => b.acertos - a.acertos || a.data.localeCompare(b.data));
+  gravarClassificacao(lista.slice(0, 10));
+  desenharClassificacao();
+  elRegisto.hidden = true;
 });
 
 // Marcações tipo velocímetro: de -90° (mentira) a 90° (verdade), graduadas de 15 em 15 graus.
@@ -239,4 +292,5 @@ async function carregarManchetes() {
 }
 
 criarEscala();
+desenharClassificacao();
 carregarManchetes();

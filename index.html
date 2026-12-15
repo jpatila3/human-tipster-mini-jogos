@@ -42,6 +42,21 @@
       </section>
 
       <p class="pontuacao">Acertos: <span id="pontos">0</span> de <span id="total">0</span></p>
+
+      <section class="registo" id="registo" hidden>
+        <p>Guarda o teu resultado na classificação.</p>
+        <form id="form-registo">
+          <input id="nome" type="text" maxlength="20" placeholder="O teu nome" autocomplete="off" required />
+          <button type="submit" class="secundario">Guardar</button>
+        </form>
+      </section>
+
+      <section class="classificacao">
+        <h2>Classificação</h2>
+        <ol id="lista-classificacao"></ol>
+        <p id="sem-classificacao" class="aviso">Ainda ninguém entrou. Sê o primeiro.</p>
+        <p class="aviso">Guardada só neste browser.</p>
+      </section>
       <p id="erro" class="erro" hidden></p>
       <p class="aviso">Só para brincar. As manchetes falsas são inventadas e estão assinaladas como tal no fim de cada ronda. Não se joga a dinheiro.</p>
     </main>
