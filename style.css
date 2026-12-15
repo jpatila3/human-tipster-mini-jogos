@@ -207,6 +207,14 @@ button:disabled {
 }
 
 /* Efeitos de resposta: golo (acerto) e cartão vermelho (erro). */
+.aviso {
+  color: var(--secundario);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin-top: 24px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+}
+
 /* Distintivo centrado e opaco: não cobre o ecrã nem deixa ver o conteúdo por trás. */
 .efeito {
   position: fixed;
